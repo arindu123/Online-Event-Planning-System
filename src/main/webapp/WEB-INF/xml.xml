@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd" version="3.1">
+	
+	<servlet>
+	<servlet-name>AddCustomerServlet </servlet-name>
+	<servlet-class>servlet.AddCustomerServlet</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+	<servlet-name>AddCustomerServlet</servlet-name>
+	<url-pattern>/AddCustomerServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+	<servlet-name>UserLoginServlet </servlet-name>
+	<servlet-class>servlet.UserLoginServlet</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+	<servlet-name>UserLoginServlet</servlet-name>
+	<url-pattern>/LoginServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+	<servlet-name>UserLogoutServlet </servlet-name>
+	<servlet-class>servlet.UserLogoutServlet</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+	<servlet-name>UserLogoutServlet</servlet-name>
+	<url-pattern>/UserLogoutServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+	<servlet-name>UpdateUserServlet </servlet-name>
+	<servlet-class>servlet.UpdateUserServlet</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+	<servlet-name>UpdateUserServlet</servlet-name>
+	<url-pattern>/UpdateUserServlet</url-pattern>
+	</servlet-mapping>
+	
+	
+	
+	
+	<servlet>
+	<servlet-name>ViewPackagesServlet</servlet-name>
+	<servlet-class>servlet.ViewPackagesServlet</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+	<servlet-name>ViewPackagesServlet</servlet-name>
+	<url-pattern>/ViewPackagesServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+	<servlet-name>UpdatePackageServlet</servlet-name>
+	<servlet-class>servlet.UpdatePackageServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+	<servlet-name>UpdatePackageServlet</servlet-name>
+	<url-pattern>/UpdatePackageServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+	<servlet-name>DeletePackageServlet</servlet-name>
+	<servlet-class>servlet.DeletePackageServlet</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+	<servlet-name>DeletePackageServlet</servlet-name>
+	<url-pattern>/DeletePackageServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+	<servlet-name>CustViewServlet</servlet-name>
+	<servlet-class>servlet.CustViewServlet</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+	<servlet-name>CustViewServlet</servlet-name>
+	<url-pattern>/CustViewServlet</url-pattern>
+	</servlet-mapping>
+	
+	
+	<servlet>
+	<servlet-name>BookingInsertServlet</servlet-name>
+	<servlet-class>servlet.BookingInsertServlet</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+	<servlet-name>BookingInsertServlet</servlet-name>
+	<url-pattern>/BookingInsertServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+	<servlet-name>BookingUpdateServlet</servlet-name>
+	<servlet-class>servlet.BookingUpdateServlet</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+	<servlet-name>BookingUpdateServlet</servlet-name>
+	<url-pattern>/BookingUpdateServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+	<servlet-name>BookingViewServlet</servlet-name>
+	<servlet-class>servlet.BookingViewServlet</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+	<servlet-name>BookingViewServlet</servlet-name>
+	<url-pattern>/BookingViewServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+	<servlet-name>BookingDeleteServlet</servlet-name>
+	<servlet-class>servlet.BookingDeleteServlet</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+	<servlet-name>BookingDeleteServlet</servlet-name>
+	<url-pattern>/BookingDeleteServlet</url-pattern>
+	</servlet-mapping>
+	
+
+	<servlet>
+	<servlet-name>PaymentInsertServlet</servlet-name>
+	<servlet-class>servlet.PaymentInsertServlet</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+	<servlet-name>PaymentInsertServlet</servlet-name>
+	<url-pattern>/PaymentInsertServlet</url-pattern>
+	</servlet-mapping>
+	
+		<servlet>
+	<servlet-name>PaymentViewServlet</servlet-name>
+	<servlet-class>servlet.PaymentViewServlet</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+	<servlet-name>PaymentViewServlet</servlet-name>
+	<url-pattern>/PaymentViewServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+	<servlet-name>PaymentUpdateServlet</servlet-name>
+	<servlet-class>servlet.PaymentUpdateServlet</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+	<servlet-name>PaymentUpdateServlet</servlet-name>
+	<url-pattern>/PaymentUpdateServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+	<servlet-name>PaymentDeleteServlet</servlet-name>
+	<servlet-class>servlet.PaymentDeleteServlet</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+	<servlet-name>PaymentDeleteServlet</servlet-name>
+	<url-pattern>/PaymentDeleteServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+	<servlet-name>AddRatingServlet</servlet-name>
+	<servlet-class>servlet.AddRatingServlet</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+	<servlet-name>AddRatingServlet</servlet-name>
+	<url-pattern>/AddRatingServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+	<servlet-name>ListRatingServlet</servlet-name>
+	<servlet-class>servlet.ListRatingServlet</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+	<servlet-name>ListRatingServlet</servlet-name>
+	<url-pattern>/ListRatingServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+	<servlet-name>ReqUpdateServlet</servlet-name>
+	<servlet-class>servlet.ReqUpdateServlet</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+	<servlet-name>ReqUpdateServlet</servlet-name>
+	<url-pattern>/ReqUpdateServlet</url-pattern>
+	</servlet-mapping>
+	
+	
+	
+	
+	
+	</web-app>
